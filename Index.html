@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Online Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Welcome to AdX Online Store</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="offers.html">Offers</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="cart.html">Cart</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Best Deals Await!</h2>
+    <p>Shop Electronics, Fashion, and more 🎉</p>
+  </section>
+
+  <section class="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+
+      <!-- Product 1 -->
+      <div class="product-card">
+        <div class="image-slider">
+          <img src="images\b1.jpg" alt="boAt Rockerz">
+          <img src="images\bs.jpg" alt="boAt Rockerz Side">
+          <img src="images\bc.jpg" alt="boAt Rockerz Close">
+        </div>
+        <h3>boAt Rockerz</h3>
+        <p>₹4,999</p>
+        <p>★★★★☆ (320 Reviews)</p>
+        <button onclick="addToCart('boAt Rockerz', 4999)">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div class="image-slider">
+          <img src="images\ib1.jpg" alt="iPhone 17 Pro Max">
+          <img src="images\ib11.jpg" alt="iPhone 17 Pro Max Back">
+          <img src="images\if1.jpg" alt="iPhone 17 Pro Max Features">
+        </div>
+        <h3>iPhone 17 Pro Max</h3>
+        <p>₹54,999</p>
+        <p>★★★★★ (1,120 Reviews)</p>
+        <button onclick="addToCart('iPhone 17 Pro Max', 54999)">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <div class="image-slider">
+          <img src="images\a1.jpg" alt="ASUS Gaming V16">
+          <img src="images\ap.jpg" alt="ASUS Gaming V16 Performance">
+          <img src="images\as.jpg" alt="ASUS Gaming V16 Software">
+        </div>
+        <h3>ASUS Gaming V16</h3>
+        <p>₹99,999</p>
+        <p>★★★★☆ (540 Reviews)</p>
+        <button onclick="addToCart('ASUS Gaming V16', 99999)">Add to Cart</button>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>

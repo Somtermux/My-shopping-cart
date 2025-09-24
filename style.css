@@ -1,0 +1,259 @@
+/* Import a modern Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9fb;
+  color: #333;
+}
+
+/* ---------- HEADER & NAV ---------- */
+header {
+  background: linear-gradient(90deg, #ff6600, #ff9900);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background: url("https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1400") no-repeat center/cover;
+  padding: 80px 20px;
+  color: #fff;
+  text-align: center;
+  border-radius: 0 0 30px 30px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+}
+
+/* ---------- PRODUCTS ---------- */
+.products {
+  padding: 50px 20px;
+}
+
+.products h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.product-card p {
+  margin: 4px 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* ---------- BUTTONS ---------- */
+button,
+.product-card button {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #ff6600, #ff9900);
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+button:hover,
+.product-card button:hover {
+  background: linear-gradient(90deg, #e65c00, #ff8000);
+  transform: scale(1.05);
+}
+
+/* ---------- OFFERS ---------- */
+.offers {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.offer {
+  background: #fff;
+  margin: 15px auto;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 10px;
+}
+
+.new-price {
+  color: #e60000;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* ---------- CART ---------- */
+.cart {
+  padding: 40px 20px;
+  background: #fff;
+  margin: 30px auto;
+  max-width: 700px;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+.cart h2 {
+  margin-bottom: 20px;
+}
+
+#cartItems p {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+/* New CSS for Delivery Address Form */
+.address-form {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #f8f8f8;
+}
+
+.address-form label {
+    font-weight: 600;
+    color: #444;
+    text-align: right;
+    padding-right: 10px;
+    align-self: center;
+}
+
+.address-form input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.address-form input[type="text"]:focus {
+    border-color: #ff6600;
+    box-shadow: 0 0 5px rgba(255, 102, 0, 0.5);
+    outline: none;
+}
+/* New CSS for the delivery date */
+#shippingDate {
+    font-weight: 600;
+    color: #007bff; /* A nice blue color for emphasis */
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.1rem;
+    padding: 10px;
+    background-color: #eaf5ff;
+    border-radius: 8px;
+}
+
+/* ---------- LOGIN ---------- */
+.login-page {
+  padding: 50px 20px;
+  max-width: 400px;
+  margin: auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-page input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.login-page button {
+  width: 100%;
+}
